@@ -1,0 +1,20 @@
+# .NET build results
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.vspscc/
+*.user
+*.csproj.vspscc
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+# Backup files
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db

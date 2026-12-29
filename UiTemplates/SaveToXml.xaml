@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Window x:Name="ProgressDialog" Title="Saving changes" Width="470" Height="100"
+        x:Class="IngDiBaSharesOrga.SaveToXml"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Closing="ProgressDialog_Closing"
+        IsHitTestVisible="False"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="ToolWindow">
+    <DockPanel>
+        <Label x:Name="ProgressText" Width="440" Height="30"
+               VerticalAlignment="Center"
+               VerticalContentAlignment="Center"
+               BorderBrush="Black"
+               BorderThickness="1">
+            Saving changes...
+        </Label>
+    </DockPanel>
+</Window>

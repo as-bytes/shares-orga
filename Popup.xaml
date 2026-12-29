@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Window x:Name="PopupWin" Title="IngDiBaSharesOrga" Width="636" Height="412"
+        x:Class="IngDiBaSharesOrga.Popup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        ResizeMode="CanResizeWithGrip"
+        SizeToContent="Manual"
+        Topmost="True"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="SingleBorderWindow"
+        mc:Ignorable="d">
+    <Grid x:Name="PopupGrid">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <TextBox x:Name="PopupText"
+                 Grid.Row="0"
+                 Grid.Column="0"
+                 Margin="0,8,0,0"
+                 HorizontalAlignment="Stretch"
+                 VerticalAlignment="Stretch"
+                 AllowDrop="False"
+                 Cursor="IBeam"
+                 Focusable="True"
+                 FontSize="9"
+                 IsReadOnly="True"
+                 IsUndoEnabled="False"
+                 TextWrapping="WrapWithOverflow"
+                 VerticalScrollBarVisibility="Visible" />
+    </Grid>
+</Window>

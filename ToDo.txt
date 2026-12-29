@@ -1,0 +1,40 @@
+﻿2018
+-------
+Market Value tab -> use calc order fee
+Hide unpackages Transaction if none
+Shares by Name split into open and closed
+(either 2 tabs or check 2 datagrids?)
+-------
+
+
+
+
+Split auf 10:1
+  AU000000PRW9
+  
+Saldo passst nicht
+  US9189141024
+  
+
+[ ] - Create LogLevel and change app title if error or warning is in log file?
+
+----------------------------------------------------------------------------------------
+
+[X] - Fix duplicate soldtransaction when using new package dialog (seems not to occure when packaging via datagrid)
+[X] - Name of Knockouts - if starts with ING Bank N.V. take what follows after?
+[X] after import and if there are possible packages, ask to open unpackaged trans tab and may be show auto package identified by amount
+[X] finish fucking split 
+[X] finish fucking package dialog
+[X] - Store Exchange in Transaction as String! (u cant possible enum all existing exchanges)
+		= storing ISIN url instead and enumarting all existing exchanges
+[X] - Mark Package - bei Cancel ist Collection ja trotzdem schon gespeichert?!
+[X] - Handle Rückzahlung / Auflösung (Knockout-Limit...)
+	= Collection kopieren und bei return wert hasChanges alte Collection überschreiben?
+[X] - Custom Message Box to center on MainForm
+[X] - Handle foreign currency in PDF's
+[X] - Group shares by IsClosed (sorted)
+[X] - if duplicate order id, show old and new and let user decide the actions (implemented for fee)
+[X] - Summary in Status bar
+[X] - Set all Data into Program folder in %AppData% to allow more structure with subfolders e.g. to back up imported .csv's
+[X] - Edit shares Name
+[X] - Support Dividend

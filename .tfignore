@@ -1,0 +1,38 @@
+# Wildcard characters are * and ?. Patterns are matched recursively unless the
+# pattern is prefixed by the \ character.
+# The ! prefix negates a pattern. This can be used to re-include an item after
+# it was excluded by a .tfignore file higher in the tree, or by the Team
+# Project Collection's global exclusions list.
+# The / character is interpreted as a \ character on Windows platforms.
+# Examples:
+#
+#  # Excludes all files ending in .txt in Alpha\Beta and all its subfolders.
+#  Alpha\Beta\*.txt
+#
+#  # Excludes all files ending in .cpp in this folder only.
+#  \*.cpp
+#
+#  # Excludes all files ending in .cpp in this folder and all subfolders.
+#  *.cpp
+#
+#  # If "Contoso" is a folder, then Contoso and all its children are excluded.
+#  # If it is a file, then only the "Contoso" in this folder is excluded.
+#  \Contoso
+#
+#  # If Help.exe is excluded by a higher .tfignore file or by the Team Project
+#  # Collection global exclusions list, then this pattern re-includes it in
+#  # this folder only.
+#  !\Help.exe
+######################################
+# Ignore .bak files
+*.bak
+# Ignore shortcuts
+*.lnk
+# Ignore TeamService Versioning
+\.vs\
+# Ignore Images icons that are not used
+\Images\famfamfam_silk_icons_v013\
+# Ignore TFS BuildProcessTemplates
+\BuildProcessTemplates
+
+\packages
