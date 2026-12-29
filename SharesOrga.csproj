@@ -257,15 +257,15 @@
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\CalcOrderFee\CalcOrderFee.csproj">
+    <ProjectReference Include="CalcOrderFee\CalcOrderFee.csproj">
       <Project>{a8c7da15-0161-47da-98c6-57d44e2523ca}</Project>
       <Name>CalcOrderFee</Name>
     </ProjectReference>
-    <ProjectReference Include="..\GetCurrentRates\GetCurrentRates.csproj">
+    <ProjectReference Include="GetCurrentRates\GetCurrentRates.csproj">
       <Project>{d28fcfe9-d63e-432e-864c-3b45f2ca9507}</Project>
       <Name>GetCurrentRates</Name>
     </ProjectReference>
-    <ProjectReference Include="..\SharesOrgaCommon\SharesOrgaCommon.csproj">
+    <ProjectReference Include="SharesOrgaCommon\SharesOrgaCommon.csproj">
       <Project>{079f86df-1bae-40ba-a98e-821428d45f5e}</Project>
       <Name>SharesOrgaCommon</Name>
     </ProjectReference>
